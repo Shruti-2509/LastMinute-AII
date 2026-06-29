@@ -1,0 +1,164 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+  background:#f5f7fb;
+}
+
+.app{
+  max-width:900px;
+  margin:40px auto;
+  padding:20px;
+}
+
+.header{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.header h1{
+  font-size:40px;
+  color:#3b82f6;
+}
+
+.header p{
+  color:gray;
+  margin-top:10px;
+}
+
+.inputBox{
+  display:flex;
+  gap:10px;
+  margin-bottom:25px;
+}
+
+input{
+  flex:1;
+  padding:14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  font-size:16px;
+}
+
+button{
+  background:#3b82f6;
+  color:white;
+  border:none;
+  padding:14px 22px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+}
+
+button:hover{
+  background:#2563eb;
+}
+
+.taskList{
+  display:grid;
+  gap:15px;
+  margin-top:20px;
+}
+
+.card{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  box-shadow:0 5px 12px rgba(0,0,0,.08);
+}
+
+.aiBox{
+  margin-top:30px;
+  background:#111827;
+  color:white;
+  padding:25px;
+  border-radius:15px;
+}
+
+.aiBox h2{
+  margin-bottom:15px;
+}
+
+textarea{
+  width:100%;
+  height:200px;
+  border:none;
+  resize:none;
+  background:#111827;
+  color:white;
+  font-size:15px;
+}
+
+.inputBox{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.inputBox input{
+    flex:1;
+    min-width:220px;
+}
+
+.card h3{
+    margin-bottom:8px;
+}
+
+.card p{
+    color:#666;
+    font-size:15px;
+}
+
+.progress{
+    width:100%;
+    height:20px;
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin-bottom:20px;
+}
+
+.progressBar{
+    height:100%;
+    background:#22c55e;
+    transition:.3s;
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  color: white;
+  font-weight: bold;
+}
+
+.critical {
+  background: #ff0000;
+}
+
+.high {
+  background: #ff6b00;
+}
+
+.medium {
+  background: #ffc107;
+  color: black;
+}
+
+.low {
+  background: #28a745;
+}
+
+.overdue {
+  background: #8b0000;
+}
+
+.analyzeBtn {
+  margin-top: 25px;
+}
